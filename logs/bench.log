@@ -1,0 +1,145 @@
+2025-11-17 12:51:24,616 DEBUG cd project-bench && python3 -m venv env
+2025-11-17 12:51:31,114 DEBUG cd project-bench && /home/rohith/project-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-11-17 12:51:33,821 DEBUG cd project-bench && /home/rohith/project-bench/env/bin/python -m pip install --quiet wheel
+2025-11-17 12:51:37,337 LOG Getting frappe
+2025-11-17 12:51:37,338 DEBUG cd project-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-11-17 12:51:45,664 LOG Installing frappe
+2025-11-17 12:51:45,664 DEBUG cd /home/rohith/project-bench && /home/rohith/project-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rohith/project-bench/apps/frappe 
+2025-11-17 12:53:13,823 DEBUG cd /home/rohith/project-bench/apps/frappe && yarn install --check-files
+2025-11-17 12:53:23,658 WARNING restart failed: Couldn't find supervisorctl in PATH
+2025-11-17 12:53:23,658 DEBUG cd project-bench && bench build
+2025-11-17 12:53:23,938 INFO /usr/local/bin/bench build
+2025-11-17 12:54:02,584 LOG setting up backups
+2025-11-17 12:54:02,595 LOG backups were set up
+2025-11-17 12:54:02,595 INFO Bench project-bench initialized
+2025-11-17 12:54:04,114 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-17 12:54:20,296 INFO /usr/local/bin/bench new-site mysite.local
+2025-11-17 12:55:40,042 INFO /usr/local/bin/bench use bench mysite.local
+2025-11-17 12:55:51,126 INFO /usr/local/bin/bench use mysite.local
+2025-11-17 12:56:02,236 INFO /usr/local/bin/bench get-app hrms --branch version-15
+2025-11-17 12:56:04,077 LOG Getting hrms
+2025-11-17 12:56:04,077 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git --branch version-15 --depth 1 --origin upstream
+2025-11-17 12:56:08,648 LOG Installing hrms
+2025-11-17 12:56:08,649 DEBUG cd /home/rohith/project-bench && /home/rohith/project-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rohith/project-bench/apps/hrms 
+2025-11-17 12:56:11,406 DEBUG cd /home/rohith/project-bench/apps/hrms && yarn install --check-files
+2025-11-17 12:56:41,108 DEBUG bench build --app hrms
+2025-11-17 12:56:41,658 INFO /usr/local/bin/bench build --app hrms
+2025-11-17 12:57:29,262 WARNING restart failed: Couldn't find supervisorctl in PATH
+2025-11-17 12:57:29,690 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-17 12:57:34,449 INFO /usr/local/bin/bench --site mysite.local install-app hrms
+2025-11-17 12:57:53,325 INFO /usr/local/bin/bench --site mysite.local install-app erpnext
+2025-11-17 12:58:08,421 INFO /usr/local/bin/bench get-app erpnext --branch version-15
+2025-11-17 12:58:10,990 LOG Getting erpnext
+2025-11-17 12:58:10,990 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-11-17 12:58:24,838 LOG Installing erpnext
+2025-11-17 12:58:24,838 DEBUG cd /home/rohith/project-bench && /home/rohith/project-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rohith/project-bench/apps/erpnext 
+2025-11-17 12:58:40,370 DEBUG cd /home/rohith/project-bench/apps/erpnext && yarn install --check-files
+2025-11-17 12:58:41,104 DEBUG bench build --app erpnext
+2025-11-17 12:58:41,384 INFO /usr/local/bin/bench build --app erpnext
+2025-11-17 12:58:46,707 WARNING restart failed: Couldn't find supervisorctl in PATH
+2025-11-17 12:58:48,393 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-17 12:58:58,223 INFO /usr/local/bin/bench --site mysite.local install-app erpnext
+2025-11-17 13:00:29,938 INFO /usr/local/bin/bench --site mysite.local install-app hrms
+2025-11-17 13:02:40,295 INFO /usr/local/bin/bench doctor
+2025-11-17 13:02:59,876 INFO /usr/local/bin/bench setup redis
+2025-11-17 13:03:01,470 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-17 13:03:19,351 INFO /usr/local/bin/bench setup redis --force
+2025-11-17 13:03:19,368 WARNING /usr/local/bin/bench setup redis --force executed with exit code 2
+2025-11-17 13:03:20,153 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-17 13:03:22,950 INFO /usr/local/bin/bench setup redis
+2025-11-17 13:03:23,782 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-17 13:03:26,430 INFO /usr/local/bin/bench doctor
+2025-11-17 13:06:16,294 INFO /usr/local/bin/bench get-app https://gitlab.com/fc-erp/fc_custom.git
+2025-11-17 13:06:16,307 LOG Getting fc_custom
+2025-11-17 13:06:16,307 DEBUG cd ./apps && git clone https://gitlab.com/fc-erp/fc_custom.git  --depth 1 --origin upstream
+2025-11-17 13:07:06,945 LOG Installing fc_custom
+2025-11-17 13:07:06,946 DEBUG cd /home/rohith/project-bench && /home/rohith/project-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rohith/project-bench/apps/fc_custom 
+2025-11-17 13:07:10,004 DEBUG cd /home/rohith/project-bench/apps/fc_custom && yarn install --check-files
+2025-11-17 13:07:29,511 DEBUG bench build --app fc_custom
+2025-11-17 13:07:29,795 INFO /usr/local/bin/bench build --app fc_custom
+2025-11-17 13:07:35,269 WARNING bench build --app fc_custom executed with exit code 1
+2025-11-17 13:07:35,269 WARNING /usr/local/bin/bench get-app https://gitlab.com/fc-erp/fc_custom.git executed with exit code 1
+2025-11-17 13:07:37,014 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-17 13:07:40,105 INFO /usr/local/bin/bench --site mysite.local install-app fc_custom
+2025-11-17 13:08:15,596 INFO /usr/local/bin/bench start
+2025-11-17 13:08:16,360 INFO /usr/local/bin/bench worker
+2025-11-17 13:08:16,402 INFO /usr/local/bin/bench watch
+2025-11-17 13:08:16,426 INFO /usr/local/bin/bench schedule
+2025-11-17 13:08:16,873 INFO /usr/local/bin/bench serve --port 8022
+2025-11-17 13:09:19,687 INFO /usr/local/bin/bench --site mysite.local install-app hrms
+2025-11-18 10:18:14,118 INFO /usr/local/bin/bench start
+2025-11-18 10:18:14,846 INFO /usr/local/bin/bench worker
+2025-11-18 10:18:15,166 INFO /usr/local/bin/bench serve --port 8022
+2025-11-18 10:18:15,199 INFO /usr/local/bin/bench watch
+2025-11-18 10:18:15,288 INFO /usr/local/bin/bench schedule
+2025-11-18 12:00:04,162 INFO /usr/local/bin/bench --verbose --site all backup
+2025-11-19 10:01:21,647 INFO /usr/local/bin/bench start
+2025-11-19 10:01:22,487 INFO /usr/local/bin/bench serve --port 8022
+2025-11-19 10:01:22,583 INFO /usr/local/bin/bench schedule
+2025-11-19 10:01:22,787 INFO /usr/local/bin/bench watch
+2025-11-19 10:01:22,964 INFO /usr/local/bin/bench worker
+2025-11-19 10:05:06,356 INFO /usr/local/bin/bench migrate
+2025-11-19 12:00:03,694 INFO /usr/local/bin/bench --verbose --site all backup
+2025-11-19 18:00:04,719 INFO /usr/local/bin/bench --verbose --site all backup
+2025-11-20 09:16:11,783 INFO /usr/local/bin/bench start
+2025-11-20 09:16:12,477 INFO /usr/local/bin/bench schedule
+2025-11-20 09:16:12,480 INFO /usr/local/bin/bench worker
+2025-11-20 09:16:12,528 INFO /usr/local/bin/bench watch
+2025-11-20 09:16:12,694 INFO /usr/local/bin/bench serve --port 8022
+2025-11-20 09:25:57,266 INFO /usr/local/bin/bench --site mysite.local set-config developer_mode 1
+2025-11-20 09:26:00,509 INFO /usr/local/bin/bench migrate
+2025-11-20 10:01:31,242 INFO /usr/local/bin/bench migrate
+2025-11-20 10:02:09,505 INFO /usr/local/bin/bench migrate
+2025-11-20 10:02:31,361 INFO /usr/local/bin/bench migrate
+2025-11-20 10:05:25,138 INFO /usr/local/bin/bench migrate
+2025-11-20 10:06:28,822 INFO /usr/local/bin/bench migrate
+2025-11-20 10:07:52,022 INFO /usr/local/bin/bench migrate
+2025-11-20 10:08:06,347 INFO /usr/local/bin/bench --site mysite.local console
+2025-11-20 10:12:31,050 INFO /usr/local/bin/bench start
+2025-11-20 10:12:31,766 INFO /usr/local/bin/bench watch
+2025-11-20 10:12:31,768 INFO /usr/local/bin/bench serve --port 8022
+2025-11-20 10:12:31,827 INFO /usr/local/bin/bench schedule
+2025-11-20 10:12:31,941 INFO /usr/local/bin/bench worker
+2025-11-20 10:13:10,825 INFO /usr/local/bin/bench migrate
+2025-11-20 10:15:45,436 INFO /usr/local/bin/bench --site mysite.local reload-doc core doctype doctype
+2025-11-20 10:15:57,117 INFO /usr/local/bin/bench --site mysite.local reload-doc core doctype role
+2025-11-20 10:16:05,389 INFO /usr/local/bin/bench --site mysite.local migrate
+2025-11-20 10:20:20,449 INFO /usr/local/bin/bench migrate
+2025-11-20 10:53:40,940 INFO /usr/local/bin/bench --site yoursite.local console
+2025-11-20 10:53:50,421 INFO /usr/local/bin/bench --site myusite.local console
+2025-11-20 10:53:57,364 INFO /usr/local/bin/bench --site mysite.local console
+2025-11-20 10:55:30,842 INFO /usr/local/bin/bench --site mysite.local console
+2025-11-20 11:20:20,255 INFO /usr/local/bin/bench migrate
+2025-11-20 11:53:15,566 INFO /usr/local/bin/bench migrate
+2025-11-20 11:56:58,684 INFO /usr/local/bin/bench migrate
+2025-11-20 12:00:04,906 INFO /usr/local/bin/bench --verbose --site all backup
+2025-11-20 12:12:40,822 INFO /usr/local/bin/bench get-app crm --branch version-15
+2025-11-20 12:12:41,948 LOG Getting crm
+2025-11-20 12:12:41,948 DEBUG cd ./apps && git clone https://github.com/frappe/crm.git --branch version-15 --depth 1 --origin upstream
+2025-11-20 12:12:43,543 WARNING cd ./apps && git clone https://github.com/frappe/crm.git --branch version-15 --depth 1 --origin upstream executed with exit code 128
+2025-11-20 12:12:43,543 WARNING /usr/local/bin/bench get-app crm --branch version-15 executed with exit code 1
+2025-11-20 12:12:43,846 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-20 12:15:27,632 INFO /usr/local/bin/bench get-app crm https://github.com/frappe/crm.git --branch main
+2025-11-20 12:15:27,646 LOG Getting crm
+2025-11-20 12:15:27,646 DEBUG cd ./apps && git clone https://github.com/frappe/crm.git --branch main --depth 1 --origin upstream
+2025-11-20 12:15:35,994 LOG Installing crm
+2025-11-20 12:15:35,995 DEBUG cd /home/rohith/project-bench && /home/rohith/project-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rohith/project-bench/apps/crm 
+2025-11-20 12:15:53,342 DEBUG cd /home/rohith/project-bench/apps/crm && yarn install --check-files
+2025-11-20 12:16:31,829 DEBUG bench build --app crm
+2025-11-20 12:16:32,280 INFO /usr/local/bin/bench build --app crm
+2025-11-20 12:31:52,867 INFO /usr/local/bin/bench version
+2025-11-20 12:32:30,069 INFO /usr/local/bin/bench start
+2025-11-20 12:32:30,802 INFO /usr/local/bin/bench watch
+2025-11-20 12:32:30,853 INFO /usr/local/bin/bench schedule
+2025-11-20 12:32:30,857 INFO /usr/local/bin/bench serve --port 8022
+2025-11-20 12:32:30,910 INFO /usr/local/bin/bench worker
+2025-11-20 12:46:51,351 INFO /usr/local/bin/bench --site mysite.local disable-app crm
+2025-11-20 12:47:04,201 INFO /usr/local/bin/bench --site mysite.local uninstall-app crm
+2025-11-20 12:47:31,624 INFO /usr/local/bin/bench remove-app crm
+2025-11-20 12:47:31,930 INFO /usr/local/bin/bench --site all list-apps --format json
+2025-11-20 12:47:33,299 INFO /usr/local/bin/bench --site mysite.local list-apps
+2025-11-20 12:47:34,280 DEBUG cd /home/rohith/project-bench && /home/rohith/project-bench/env/bin/python -m pip uninstall -y crm
+2025-11-20 12:47:51,246 INFO App moved from apps/crm to archived/apps/crm-2025-11-20
+2025-11-20 12:47:51,256 WARNING restart failed: Couldn't find supervisorctl in PATH
+2025-11-20 12:47:51,912 INFO A newer version of bench is available: 5.23.0 → 5.27.0
+2025-11-20 12:48:21,606 INFO /usr/local/bin/bench version
