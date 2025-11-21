@@ -7,3 +7,78 @@ Form Dict: {'doc': '{"docstatus":0,"doctype":"Project","name":"new-project-upvzr
 2025-11-18 15:01:51,951 ERROR frappe New Exception collected in error log
 Site: mysite.local
 Form Dict: {'doc': '{"docstatus":0,"doctype":"Timesheet","name":"new-timesheet-xaetqqbhve","__islocal":1,"__unsaved":1,"owner":"Administrator","naming_series":"TS-.YYYY.-","company":"faircode","currency":"INR","exchange_rate":1,"status":"Draft","time_logs":[{"docstatus":0,"doctype":"Timesheet Detail","name":"new-timesheet-detail-ptmvacacrm","__islocal":1,"__unsaved":1,"owner":"Administrator","completed":0,"is_billable":0,"billing_amount":0,"costing_amount":0,"parent":"new-timesheet-xaetqqbhve","parentfield":"time_logs","parenttype":"Timesheet","idx":1,"project":"PROJ-0001"}],"total_hours":0,"total_billable_amount":0,"total_billable_hours":0,"total_costing_amount":0,"parent_project":"PROJ-0001"}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}
+2025-11-20 14:45:57,775 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'report_name': 'Project Task Performance', 'filters': '{"from_date":"2025-10-20","to_date":"2025-11-20"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2025-11-20 14:46:17,181 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'report_name': 'Project Task Performance', 'filters': '{"from_date":"2025-10-21","to_date":"2025-11-20"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'cmd': 'frappe.desk.query_report.run'}
+2025-11-20 15:01:48,280 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'report_name': 'Project Task Performance', 'filters': '{"from_date":"2025-10-20","to_date":"2025-11-20"}', 'ignore_prepared_report': 'false', 'are_default_filters': 'true', 'cmd': 'frappe.desk.query_report.run'}
+2025-11-21 09:39:36,638 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-mdnebwctwq","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":1,"subject":"new task 1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"cp"}', 'cmd': 'frappe.client.save'}
+2025-11-21 09:39:56,275 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-mdnebwctwq","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":false,"subject":"new task 1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"cp"}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}
+2025-11-21 09:45:43,504 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-jgjkjtbytf","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22"}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}
+2025-11-21 09:53:30,501 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-stlksboujm","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":1,"subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","custom_abbreviation":"asap","exp_end_date":"2025-11-22"}', 'cmd': 'frappe.client.save'}
+2025-11-21 10:01:10,504 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-ykyqescbjk","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":1,"subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"asap"}', 'cmd': 'frappe.client.save'}
+2025-11-21 10:13:36,022 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-ykyqescbjk","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":false,"subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"asap"}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}
+2025-11-21 10:14:12,234 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-oodkiznrgo","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"asap"}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}
+2025-11-21 10:14:32,806 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-oodkiznrgo","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"asap"}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}
+2025-11-21 10:35:25,708 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-gbcbytyjqi","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":1,"subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"asap"}', 'cmd': 'frappe.client.save'}
+2025-11-21 10:36:28,897 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-tujmoowvzd","__islocal":1,"__unsaved":1,"owner":"Administrator","project":"PROJ-0004","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":1,"subject":"new task1","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"asap"}', 'cmd': 'frappe.client.save'}
+2025-11-21 10:42:25,353 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Task","name":"new-task-issvpwecdt","__islocal":1,"__unsaved":1,"owner":"Administrator","is_group":0,"is_template":0,"status":"Open","priority":"Low","expected_time":0,"is_milestone":0,"depends_on":[],"company":"faircode","__run_link_triggers":1,"subject":"new task1","project":"PROJ-0004","exp_start_date":"2025-11-21","exp_end_date":"2025-11-22","custom_abbreviation":"asap"}', 'cmd': 'frappe.client.save'}
+2025-11-21 10:57:35,171 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:57:52,529 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:57:57,065 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:58:01,745 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:58:07,773 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:58:19,904 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:58:35,825 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:59:07,124 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 10:59:17,656 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 11:09:59,151 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}
+2025-11-21 11:12:32,041 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'doctype': 'Task', 'with_parent': '1', 'cached_timestamp': '', 'cmd': 'frappe.desk.form.load.getdoctype'}

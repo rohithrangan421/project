@@ -37,5 +37,15 @@
         "required": [],
         "idx": 4,
         "version": "0.0.1"
+    },
+    "crm": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "9335743ce46b69b79b86adcafff77a1ef925905b",
+            "branch": "main"
+        },
+        "required": [],
+        "idx": 5,
+        "version": "1.56.3"
     }
 }

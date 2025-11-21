@@ -22,3 +22,9 @@ Backup Summary for mysite.local at 2025-11-20 12:01:01.864578
 Config  : ./mysite.local/private/backups/20251120_120012-mysite_local-site_config_backup.json 247.0B
 Database: ./mysite.local/private/backups/20251120_120012-mysite_local-database.sql.gz         33.9MiB
 Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_d3494c822895a08f --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _d3494c822895a08f | /usr/bin/gzip >> ./mysite.local/private/backups/20251121_120007-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-11-21 12:00:35.635726
+Config  : ./mysite.local/private/backups/20251121_120007-mysite_local-site_config_backup.json 247.0B
+Database: ./mysite.local/private/backups/20251121_120007-mysite_local-database.sql.gz         34.3MiB
+Backup for Site mysite.local has been successfully completed
